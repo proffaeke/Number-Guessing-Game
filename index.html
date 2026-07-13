@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+    <div
+      class="min-h-screen flex justify-center items-center font-sans bg-linear-to-br from-slate-900 via-indigo-950 to-indigo-900 p-5 text-white"
+    >
+      <div class="w-full max-w-137.5 text-center">
+        <h1 class="text-5xl font-bold mb-2.5 sm:text-[2rem]">
+          🎯 Guess The Number
+        </h1>
+        <p class="text-slate-300 mb-7.5">
+          I'm thinking of a number between <b>1 and 100</b>
+        </p>
+
+        <div
+          class="bg-white/10 backdrop-blur-sm rounded-[25px] border border-white/10 p-10 sm:p-6.25"
+        >
+          <input
+            type="number"
+            id="guessInput"
+            placeholder="Enter your guess"
+            class="w-full p-4 bg-white/10 text-white border-none rounded-[15px] placeholder:text-slate-400 text-[1rem] mb-5 outline-none"
+          />
+          <button
+            id="guessBtn"
+            class="w-full p-3.75 mb-2.5 bg-linear-to-r from-cyan-500 to-blue-500 border-none rounded-[15px] cursor-pointer text-[1rem] text-white font-semibold hover:-translate-y-1 hover:shadow-[0_0_25px_#38bdf8] transition-transform duration-200"
+          >
+            Guess
+          </button>
+          <h2
+            id="message"
+            class="my-6.25 min-h-12.5 text-2xl font-bold sm:flex-col sm:items-center"
+          >
+            Start Guessing...
+          </h2>
+
+          <div class="flex justify-center gap-5 mb-6.25">
+            <div class="w-32.5 p-5 rounded-[15px] bg-white/10 sm:w-full">
+              <h3 id="attempts" class="text-[2rem] text-sky-400 font-semibold">
+                0
+              </h3>
+              <p>Attempts</p>
+            </div>
+
+            <div class="w-132.5 p-5 rounded-[15px] bg-white/10 sm:w-full">
+              <h3 id="bestScore" class="text-[2rem] text-sky-400 font-semibold">
+                --
+              </h3>
+              <p>Best Score</p>
+            </div>
+          </div>
+
+          <button
+            id="restartBtn"
+            class="bg-linear-to-r from-cyan-500 to-blue-500 border border-gray-300 py-3.5 px-7.5 border-none font-semibold rounded-[50px] cursor-pointer text-white mt-6 hover:-translate-y-1 hover:shadow-[0_0_25px_#38bdf8] transition-transform duration-200"
+          >
+            🔁 New Game
+          </button>
+        </div>
+      </div>
+      <script src="index.js"></script>
+    </div>
+  </body>
+</html>
